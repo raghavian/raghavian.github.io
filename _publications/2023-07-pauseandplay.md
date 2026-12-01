@@ -8,6 +8,7 @@ date: 2023-07-27
 venue: 'Nature Neuroscience'
 pubtype: 'journal'
 project: 'ai4sciences'
+projectname: 'ai4sciences'
 paperurl: https://www.nature.com/articles/s41593-023-01396-3
 pdf: https://www.nature.com/articles/s41593-023-01396-3.pdf
 ---

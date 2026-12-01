@@ -8,6 +8,7 @@ date: 2024-06-08
 venue: 'Nature Communications'
 pubtype: 'journal'
 project: 'ai4sciences'
+projectname: 'ai4sciences'
 paperurl: https://www.nature.com/articles/s41467-024-48925-7
 pdf: https://www.nature.com/articles/s41467-024-48925-7.pdf
 ---

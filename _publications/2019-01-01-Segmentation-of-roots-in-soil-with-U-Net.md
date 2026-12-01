@@ -8,5 +8,6 @@ date: 2019-01-01
 venue: 'Journal of Plant Methods'
 pubtype: 'journal'
 project: 'ai4sciences'
+projectname: 'ai4sciences'
 paperurl: https://arxiv.org/abs/1902.11050
 ---

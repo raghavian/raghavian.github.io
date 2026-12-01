@@ -8,6 +8,7 @@ date: 2023-09-07
 venue: 'Limnology and Oceanography: Methods'
 pubtype: 'journal'
 project: 'ai4sciences'
+projectname: 'ai4sciences'
 paperurl: https://aslopubs.onlinelibrary.wiley.com/doi/10.1002/lom3.10573
 pdf: https://aslopubs.onlinelibrary.wiley.com/doi/epdf/10.1002/lom3.10573 
 ---
