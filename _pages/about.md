@@ -35,6 +35,7 @@ We are organizing the first P1 Program on Green AI Workshop on 8 May, 2026. See 
 
 ## News
 * 2026-12: RS has joined the UCPH Steering Committee on AI leading the Sustainability Subgroup
+* 2026-12: RS has been recognised at the Department of CS, UCPH for "For sustained excellence in teaching, research and organizational contribution" in 2026.
 * 2026-10: RS will serve as Action Editor for [TMLR](https://jmlr.org/tmlr/)
 * 2026-09: [Bakhtiarifard et al.](https://arxiv.org/abs/2605.15551), "Characterizing Learning in Deep Neural Networks using Tractable Algorithmic Complexity Analysis" accepted to <span style="background-color: #4285F4; color: white; padding: 2px 5px; border-radius: 3px;">NeurIPS</span>.
 * 2026-09: [Chen & Selvan](https://arxiv.org/abs/2509.10367), "A Discrepancy-Based Perspective on Dataset Condensation" accepted to <span style="background-color: #4285F4; color: white; padding: 2px 5px; border-radius: 3px;">TMLR</span> with Survey certification.
